@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "@cloudscape-design/collection-hooks": "1.0.111",
-    "@cloudscape-design/components": "3.0.1425",
+    "@cloudscape-design/components": "3.0.1433",
     "@cloudscape-design/global-styles": "1.0.72",
     "@tanstack/react-query": "5.108.4",
     "react": "19.3.1",
